@@ -161,7 +161,7 @@ The installer runs this build automatically.
 
 ## License
 
-Nyx is free software, licensed under the **GNU Affero General Public License v3.0** (AGPL-3.0). See [LICENSE](LICENSE).
+Nyx-WebUI is free software, licensed under the **GNU Affero General Public License v3.0** (AGPL-3.0). See [LICENSE](LICENSE).
 
 You may use, study, change and share Nyx. If you distribute a modified version, **or run it as a service that other people use over a network**, you must make your source code available under the same license.
 
