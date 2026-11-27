@@ -46,7 +46,7 @@ from database import (
 )
 
 # ── Allowed hosts & CORS origin ───────────────────────────────────────────────
-# Set NYX_ALLOWED_HOST env var to your public domain, e.g. "nyx.flavioknobel.org"
+# Set NYX_ALLOWED_HOST env var to your public domain, e.g. "nyx.yourdomain.com"
 # Defaults to localhost only — MUST be set for WAN access.
 ALLOWED_HOST    = os.environ.get("NYX_ALLOWED_HOST", "localhost")
 ALLOWED_ORIGINS = [
